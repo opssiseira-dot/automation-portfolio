@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pipeline"
+version = "1.0.0"
+description = "Resumable multi-source pipeline with per-source state and transition alerts"
+requires-python = ">=3.11"
+dependencies = ["portalscraper>=1.0.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+include = ["pipeline*"]
