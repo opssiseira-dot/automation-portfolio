@@ -3,6 +3,9 @@
 Three production-shaped artifacts. Not mockups: each runs, has tests, and logs
 what it did.
 
+- `PROFILE.md`: the one-page pitch to send with an application.
+- `CHANNEL-PLAN.md`: where to apply, in what order, with the message template.
+
 | Artifact | What it shows | Run |
 |---|---|---|
 | `scraper/` | Retry with backoff, idempotent storage, robots check, 404 stops at once, pagination | `python -m portalscraper --url ... --max-pages 3` |
