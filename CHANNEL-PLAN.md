@@ -14,7 +14,10 @@ measured in the December 2026 market scan in
 
 ## Channel A: white-label build partner (primary)
 
-Open listings that ask for exactly this, checked 15 Dec 2026:
+Open listings that ask for exactly this, checked 15 Dec 2026. Freelancer, Make.com
+community, TaskSplice and Contra pages answered a direct request; Upwork blocks
+automated requests, so the two Upwork listings come from the search index and
+need one manual look when logged in:
 
 - Upwork, "AI Automation Developer, Long-Term Agency Partnership / White-Label
   Projects", $400 fixed price, posted 6 Dec 2026.
